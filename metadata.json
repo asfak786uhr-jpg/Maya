@@ -1,0 +1,6 @@
+{
+  "name": "Maya AI",
+  "description": "Voice-first autonomous Hindi, Hinglish, and English Android AI assistant with Gemini task planning, Android app and device controls, automation macros, encrypted memory, reminders, AI visual studio, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

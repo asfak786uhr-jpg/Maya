@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Maya AI</string>
+    <string name="accessibility_service_label">Maya AI Screen Control</string>
+    <string name="accessibility_service_description">Allows Maya AI to read non-sensitive on-screen text and perform user-authorized taps, typing, and navigation when you explicitly command it. Passwords and OTP fields are never read.</string>
+    <string name="notification_service_label">Maya AI Notification Reader</string>
+    <string name="voice_service_channel_name">Maya Voice Assistant</string>
+    <string name="voice_service_notification_title">Maya AI Listening Ready</string>
+    <string name="voice_service_notification_text">Say \"Hey Maya\" or tap to speak. Tap Stop to end background listening.</string>
+    <string name="reminder_channel_name">Maya Reminders &amp; Scheduled Tasks</string>
+    <string name="firebase_required_notice">Live Gemini AI and cloud sync require Firebase. Showing clearly labeled sample AI responses while all native Android device controls run live.</string>
+</resources>
